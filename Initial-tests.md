@@ -2,6 +2,7 @@ Before assembling all the components, a series of initial tests were performed o
 
 ### Grove Light Sensor test  
 Using an arduino Mega 2560 and the grove base shield, we tested the Grove Light Sensor to determine a threshold value that says if the room light is on/off.  
+
 (insert here light sensor test photos)  
   
 We connected the Light sensor on the analog port A0, read its value and then used a serial print to print the sensor reading. Here is a snippet of the code:  
@@ -31,7 +32,7 @@ After testing the Light Sensor and determining the threshold value, we tested th
   
 (insert here relay testing photos)  
 
-To activate/deactivate the Relay, we used the light sensor and the threshold value we had just obtained. If the room light is ON (sensor reading above threshold), the relay is activated. Otherwise, it is deactivated. Here is a snippet of the code:  
+To activate/deactivate the Relay, we used the light sensor and the threshold value we just obtained. If the room light is ON (sensor reading above threshold), the relay is activated. Otherwise, it is deactivated. Here is a snippet of the code:  
 ```c  
 // Define the pins to which the sensor and relay are attached.
 const int pinLightSensor = A3;
@@ -64,5 +65,13 @@ void loop()
 }
 ```  
 
-When the Relay is activated, a red LED is turned ON and when the Relay is deactivated, the red LED is turned OFF. Also, whenever the Relay is activated/deactivated, it is possible to hear a switch sound.  
-(insert relay on/off photos)
+When the Relay is activated, a red LED is turned ON and when the Relay is deactivated, the red LED is turned OFF. Also, whenever the Relay is activated/deactivated, it is possible to hear a switch sound. See the pictures below:  
+ 
+(insert relay on/off photos)  
+
+### Light Sensor, Relay and DC motor integration  
+Now that both the Light Sensor and the Relay have been tested, we need to add a DC motor to the circuit, which will be responsible for moving the hand. To do that, we just connected the relay between the motor and the Power Supply. The picture below illustrates the circuit:  
+(insert motor/relay/sensor picture)  
+At this point we used a fixed 5V, 3A power input because we don't have the hand connected to the motor yet. We will adjust it later, so the slapping hand isn't too fast or too slow.  
+
+
