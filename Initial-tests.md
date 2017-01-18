@@ -1,6 +1,6 @@
 Before assembling all the components, a series of initial tests were performed on them to verify if they work and how they work so we know how to use them in our final project.
 
-##Grove Light Sensor  
+### Grove Light Sensor  
 Using an arduino Mega 2560 and the grove base shield, we tested the Grove Light Sensor to determine a threshold value that says if the room light is on/off.  
 (insert here light sensor test photos)  
   
@@ -22,11 +22,11 @@ void loop()
     
 }  
 ```
-With the Serial Monitor Open, we made several measurements and established that the a good threshold value was 400. Hence, if the sensor reading is greater than 400, that means the light is on, otherwise it is off. Here are some screenshots of the serial monitor:  
+With the Serial Monitor Open, we made several measurements and established that a good threshold value was 400. Hence, if the sensor reading is greater than 400, that means the light is on, otherwise it is off. Here are some screenshots of the serial monitor:  
 
 (insert serial monitor screenshoots)  
 
-## Grove Relay  
+### Grove Relay  
 After testing the Light Sensor and determining the threshold value, we tested the Grove Relay to understand how it works. We used the same setup of the light sensor sensor and just added the Realy on port 8.  
   
 (insert here relay testing photos)  
