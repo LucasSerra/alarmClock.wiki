@@ -1,6 +1,65 @@
-   
-***   Before assembling all the components, a series of initial tests were performed on them to verify if they work and how they work so we know how to use them in our final project.  
+Before assembling all the components, a series of initial tests were performed on them to verify if they work and how they work so we know how to use them in our final project.
 
 ##Grove Light Sensor  
+Using an arduino Mega 2560 and the grove base shield, we tested the Grove Light Sensor to determine a threshold value that says if the room light is on/off.  
+(insert here light sensor test photos)  
+  
+We connected the Light sensor on the analog port A0, read its value and then used a serial print to print the sensor reading. Here is a snippet of the code:  
 
-## Grove Relay
+```c  
+// Light Sensor pin
+const int pinLight = A0;
+void setup(){
+  Serial.begin(9600);
+}
+void loop()
+{
+    // Read the value of the light sensor. The light sensor is an analog sensor.
+    int sensorValue = analogRead(pinLight);
+    
+    // Print sensorValue
+    Serial.println(sensorValue);
+    
+}  
+```
+With the Serial Monitor Open, we made several measurements and established that the a good threshold value was 400. Hence, if the sensor reading is greater than 400, that means the light is on, otherwise it is off. Here are some screenshots of the serial monitor:  
+
+(insert serial monitor screenshoots)  
+
+## Grove Relay  
+After testing the Light Sensor and determining the threshold value, we tested the Grove Relay to understand how it works. We used the same setup of the light sensor sensor and just added the Realy on port 8.  
+  
+(insert here relay testing photos)  
+
+To activate/deactivate the Relay, we used the light sensor and the threshold value we had just obtained. If the room light is ON (sensor reading above threshold), the relay is activated. Otherwise, it is deactivated. Here is a snippet of the code:  
+```c  
+// Define the pins to which the sensor and relay are attached.
+const int pinLightSensor = A3;
+const int relayPin =  8;
+
+// Defines the light-sensor threshold value( we obtained this value while testing the light sensor)
+int thresholdvalue = 400;
+
+void setup()
+{
+    // Configure the relay's pin for output signals.
+    pinMode(relayPin, OUTPUT);
+}
+
+void loop()
+{
+    // Read the value of the light sensor.
+    int sensorValue = analogRead(pinLightSensor);
+
+    // Activate the realy if the sensor value is above threshold
+    if (sensorValue > thresholdvalue)   
+    {
+        digitalWrite(relayPin, HIGH);
+    }
+    else   
+    {
+        digitalWrite(relayPin, LOW);
+    }
+    delay(10);
+}
+```
