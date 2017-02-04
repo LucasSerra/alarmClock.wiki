@@ -77,4 +77,15 @@ Now that both the Light Sensor and the Relay have been tested, we need to add a 
 ![Motor Relay Sensor] (https://github.com/LucasSerra/alarmClock/blob/master/Images/motorRelaySensorPicture.jpg "Motor/Relay/Sensor")
 At this point we used a fixed 5V, 3A power input because we don't have the fake hand connected to the motor yet. We will adjust it later, so the slapping hand isn't too fast or too slow.  
 
+###Light Sensor, Relay, DC motor and Sound Buzzer integration  
+Finally, we added a really annoying sound buzzer to the circuit(like a slapping hand wasn't enough already haha). The grove Sound Buzzer enables us to customize the melody, but we used the default one. The picture below illustrates the final testing circuit(note that here we are already using the Spark Core, instead of Arduino Mega):  
+![soundBuzzerTestphoto] (https://github.com/LucasSerra/alarmClock/blob/master/Images/soundBuzzerTestphoto.jpg "soundBuzzerTestphoto")  
+
+The components are:  
+1. Sound Buzzer;  
+2. DC motor;  
+3. Relay;  
+4. Light Sensor  
+5. Spark Core
+
 
