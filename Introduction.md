@@ -1,4 +1,4 @@
-The **aSlap alarm** is a internet connected alarm clock based on the [Particle](https://www.particle.io/) (former Spark) platform. The device was built with the idea of being a project that mixes microcontrollers, IoT (Internet of Things) and innovative functionalities. It allows for the alarm time to be set online (on multiple interfaces), uses a motor to _slap_  the user to wake up, and only turn's off when the light in the room is switched on.  
+The **aSlap alarm** is an internet connected alarm clock based on the [Particle](https://www.particle.io/) (former Spark) platform. The device was built with the idea of being a project that mixes microcontrollers, IoT (Internet of Things) and innovative functionalities. It allows for the alarm time to be set online (on multiple interfaces), uses a motor to _slap_  the user to wake up, and only turn's off when the light in the room is switched on.  
 
 ##Schematics##
 
