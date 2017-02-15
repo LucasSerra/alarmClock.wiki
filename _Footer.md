@@ -1,0 +1,1 @@
+Tired of reading all this documentation? Go to our [download page](https://lucasserra.github.io/alarmClock/) and starting using aSlap right now!!!
