@@ -4,7 +4,7 @@ The web page is one of the two possible interfaces to set the aSlap alarm(the ot
 ![page in google chrome for desktop](http://i.imgur.com/kGyoM8e.png)
 
 ## Code
-The source code contains an HTML part, which uses bootstrap to be responsive. You can learn more from bootstrap [here](getbootstrap.com/)
+The source code contains an HTML part, which uses bootstrap to be responsive. You can learn more from bootstrap [here](www.getbootstrap.com)
 Asides, we have some javascript code, which includes the following scripts:
 * date_time: to show the time on the screen for the user
 * aSlap: to send the information to Spark Core using it's own methods
