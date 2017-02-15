@@ -7,6 +7,7 @@ The web page is one of the two interfaces to set the aSlap alarm(the other one i
 
 ## Code
 The source code contains an HTML part, which uses bootstrap to be responsive. You can learn more from bootstrap [here](getbootstrap.com/)
-Asides, we have some javascript code, which includes the following functions:
-
-to put hour, minute and second from the given alarm time togheter
+Asides, we have some javascript code, which includes the following scripts:
+* date_time: to show the time on the screen for the user
+* aSlap: to send the information to Spark Core using it's own methods
+* concatenate: to put hour, minute and second from the given alarm time togheter to sendo it to spark core
